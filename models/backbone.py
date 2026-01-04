@@ -312,6 +312,15 @@ class Joiner(nn.Sequential):
         return out, pos
 
 
+# ------------------------------------------------------------------------
+# Portions of the DINOv3 backbone loading utilities below are adapted from DINOv3:
+# https://github.com/facebookresearch/dinov3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# Licensed under the DINOv3 License (see THIRD_PARTY_LICENSES/DINOV3_LICENSE.txt).
+# If you use this functionality in research, please cite:
+# Siméoni et al., "DINOv3", arXiv:2508.10104 (2025).
+# ------------------------------------------------------------------------
+
 def _unwrap_state_dict(checkpoint):
     if not isinstance(checkpoint, dict):
         raise RuntimeError("Invalid checkpoint format")

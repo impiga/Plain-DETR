@@ -1,3 +1,14 @@
+"""DINOv3 integration helpers."""
+
+# ------------------------------------------------------------------------
+# Portions of this file are adapted from DINOv3:
+# https://github.com/facebookresearch/dinov3
+# Copyright (c) Meta Platforms, Inc. and affiliates.
+# Licensed under the DINOv3 License (see THIRD_PARTY_LICENSES/DINOV3_LICENSE.txt).
+# If you use this functionality in research, please cite:
+# Siméoni et al., "DINOv3", arXiv:2508.10104 (2025).
+# ------------------------------------------------------------------------
+
 import logging
 from typing import List, Optional, Union
 

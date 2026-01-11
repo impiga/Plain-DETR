@@ -3,7 +3,7 @@
 #SBATCH --partition=serc
 #SBATCH --gres=gpu:1
 #SBATCH --cpus-per-task=48
-#SBATCH --mem=18G
+#SBATCH --mem=48G
 #SBATCH --time=12:00:00
 #SBATCH --output=slurm-train-%j.out
 #SBATCH --error=slurm-train-%j.err
